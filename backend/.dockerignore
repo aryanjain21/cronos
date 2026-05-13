@@ -1,0 +1,10 @@
+target/
+*.jar
+*.war
+.git/
+.DS_Store
+logs/
+*.md
+.idea/
+.env
+.env.*

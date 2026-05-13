@@ -1,0 +1,389 @@
+{
+  "root_group": {
+    "groups": [
+      {
+        "name": "create_job",
+        "path": "::create_job",
+        "id": "0d2d2cba6eeaec8a37c603b804a89acc",
+        "groups": [],
+        "checks": [
+            {
+              "path": "::create_job::create job 201",
+              "id": "baeb698bf7cce893a4ee1e7870f3ed78",
+              "passes": 3066,
+              "fails": 0,
+              "name": "create job 201"
+            },
+            {
+              "id": "8dfbbb2d9c5449f88f5e691202648921",
+              "passes": 3066,
+              "fails": 0,
+              "name": "create job has id",
+              "path": "::create_job::create job has id"
+            }
+          ]
+      },
+      {
+        "id": "00969b22cbbf5f6cc5a53f2c219d9737",
+        "groups": [],
+        "checks": [
+            {
+              "fails": 0,
+              "name": "list jobs 200",
+              "path": "::list_jobs::list jobs 200",
+              "id": "c3d435d675f54a961f45a49c1bf90888",
+              "passes": 3066
+            },
+            {
+              "passes": 3066,
+              "fails": 0,
+              "name": "list has content",
+              "path": "::list_jobs::list has content",
+              "id": "621d7652c8483fe963809fa9fd29d92e"
+            }
+          ],
+        "name": "list_jobs",
+        "path": "::list_jobs"
+      },
+      {
+        "id": "b0173ac3ad73a0e32b2b20ad5b651aa8",
+        "groups": [],
+        "checks": [
+            {
+              "id": "2515f48a3beb5fcb7aa45e59b39519d7",
+              "passes": 3066,
+              "fails": 0,
+              "name": "get job 200",
+              "path": "::get_job::get job 200"
+            },
+            {
+              "name": "get job has id",
+              "path": "::get_job::get job has id",
+              "id": "54dc1a984dc8a262ca1758d4ddf9b528",
+              "passes": 3066,
+              "fails": 0
+            }
+          ],
+        "name": "get_job",
+        "path": "::get_job"
+      },
+      {
+        "name": "cancel_job",
+        "path": "::cancel_job",
+        "id": "3c183aeca821fea7d00adee0656e480e",
+        "groups": [],
+        "checks": [
+            {
+              "id": "3bca81fa3599619cef27087cc796036b",
+              "passes": 3066,
+              "fails": 0,
+              "name": "cancel accepted",
+              "path": "::cancel_job::cancel accepted"
+            }
+          ]
+      },
+      {
+        "id": "aa1ba862db6b1d32ebc76b6c37085bc3",
+        "groups": [],
+        "checks": [
+            {
+              "fails": 0,
+              "name": "delete job 200",
+              "path": "::delete_job::delete job 200",
+              "id": "0503ede8a5b324ad434e7cb2f01bd1a1",
+              "passes": 3066
+            }
+          ],
+        "name": "delete_job",
+        "path": "::delete_job"
+      }
+    ],
+    "checks": [
+      {
+        "path": "::login status 200",
+        "id": "a9f04e9f501317c68a9f824e04811bea",
+        "passes": 50,
+        "fails": 0,
+        "name": "login status 200"
+      },
+      {
+        "fails": 0,
+        "name": "login has token",
+        "path": "::login has token",
+        "id": "76fad3378234b1d9b3859991679a6c46",
+        "passes": 50
+      }
+    ],
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "options": {
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": false
+  },
+  "state": {
+    "isStdOutTTY": true,
+    "isStdErrTTY": true,
+    "testRunDurationMs": 328349.047
+  },
+  "metrics": {
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 50,
+        "min": 50,
+        "max": 50
+      }
+    },
+    "checks": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 1,
+        "passes": 24628,
+        "fails": 0
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 31100467,
+        "rate": 94717.70143435197
+      }
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 1,
+        "min": 1,
+        "max": 50
+      }
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0,
+        "min": 0,
+        "med": 0
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0.009,
+        "med": 0.028,
+        "max": 52.334,
+        "p(90)": 0.077,
+        "p(95)": 0.099,
+        "avg": 0.052282307193778764
+      }
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 6220572,
+        "rate": 18944.997882086132
+      }
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 2463.673371824533,
+        "min": 1916.351791,
+        "med": 2457.018792,
+        "max": 5187.999208,
+        "p(90)": 2847.4804165,
+        "p(95)": 2895.4153545
+      }
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0.656,
+        "med": 2.773,
+        "max": 56133.181,
+        "p(90)": 6.7861,
+        "p(95)": 15.646749999999983,
+        "avg": 12.96378995463378
+      },
+      "thresholds": {
+        "p(95)<2000": {
+          "ok": true
+        }
+      }
+    },
+    "http_reqs": {
+      "values": {
+        "count": 15430,
+        "rate": 46.99267484092926
+      },
+      "type": "counter",
+      "contains": "default"
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.03059073233959651,
+        "min": 0.003,
+        "med": 0.01,
+        "max": 121.023,
+        "p(90)": 0.017,
+        "p(95)": 0.02
+      }
+    },
+    "group_duration": {
+      "contains": "time",
+      "values": {
+        "avg": 8.773901539856492,
+        "min": 0.729917,
+        "med": 2.886646,
+        "max": 1642.689291,
+        "p(90)": 6.7161003,
+        "p(95)": 13.478572949999998
+      },
+      "type": "trend"
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 3066,
+        "rate": 9.337624177724505
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 12.96378995463378,
+        "min": 0.656,
+        "med": 2.773,
+        "max": 56133.181,
+        "p(90)": 6.7861,
+        "p(95)": 15.646749999999983
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "med": 0,
+        "max": 4.697,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0.003325729099157487
+      }
+    },
+    "http_req_blocked": {
+      "values": {
+        "max": 127.533,
+        "p(90)": 0.004,
+        "p(95)": 0.006,
+        "avg": 0.02319403758911154,
+        "min": 0.001,
+        "med": 0.002
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_failed": {
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 15430
+      },
+      "thresholds": {
+        "rate<0.05": {
+          "ok": true
+        }
+      },
+      "type": "rate"
+    },
+    "auth_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 137.75,
+        "min": 77,
+        "med": 82,
+        "max": 1120,
+        "p(90)": 218.60000000000002,
+        "p(95)": 405.94999999999993
+      },
+      "thresholds": {
+        "p(95)<1000": {
+          "ok": true
+        }
+      }
+    },
+    "jobs_created_total": {
+      "contains": "default",
+      "values": {
+        "count": 3066,
+        "rate": 9.337624177724505
+      },
+      "type": "counter"
+    },
+    "job_create_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 16.223091976516635,
+        "min": 2,
+        "med": 4,
+        "max": 1642,
+        "p(90)": 10,
+        "p(95)": 23
+      },
+      "thresholds": {
+        "p(95)<1500": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 12.880916915100357,
+        "min": 0.638,
+        "med": 2.7295,
+        "max": 56105.063,
+        "p(90)": 6.7011,
+        "p(95)": 15.565099999999985
+      }
+    },
+    "success_rate": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "fails": 0,
+        "rate": 1,
+        "passes": 15380
+      }
+    }
+  }
+}
